@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>윈도우 알람</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="container">
+        <header>
+            <h1>Alarm</h1>
+        </header>
+
+        <main>
+            <div class="clock-display">
+                <span id="hours">00</span><span class="colon">:</span><span id="minutes">00</span><span class="colon">:</span><span id="seconds">00</span>
+                <span id="ampm">AM</span>
+            </div>
+
+            <div class="alarm-controls">
+                <div class="input-group">
+                    <input type="time" id="alarm-time-input" required>
+                </div>
+                <button id="set-alarm-btn" class="btn">알람 설정</button>
+            </div>
+
+            <div class="active-alarms">
+                <h3>설정된 알람</h3>
+                <ul id="alarm-list">
+                    <!-- 알람 리스트가 여기에 추가됩니다 -->
+                </ul>
+            </div>
+        </main>
+    </div>
+
+    <!-- 알람 모달 -->
+    <div id="alarm-modal" class="modal hidden">
+        <div class="modal-content">
+            <div class="bell-icon">🔔</div>
+            <h2>알람 시간입니다!</h2>
+            <p id="alarm-modal-time">00:00</p>
+            <button id="stop-alarm-btn" class="btn stop-btn">알람 끄기</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
